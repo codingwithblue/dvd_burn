@@ -1,0 +1,35 @@
+appId: com.dvdrunner.app
+productName: DVD Runner
+copyright: Copyright c 2025
+
+directories:
+  output: build
+  buildResources: resources
+
+files:
+  - dist/**/*
+  - resources/**/*
+  - package.json
+
+npmRebuild: false
+asarUnpack:
+  - '**/node_modules/better-sqlite3/**'
+
+extraResources:
+  - from: resources/runner
+    to: runner
+    filter:
+      - '**/*'
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: resources/icons/icon.ico
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: always
+

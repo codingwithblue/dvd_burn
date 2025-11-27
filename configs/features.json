@@ -1,0 +1,11 @@
+{
+  "tabs": {
+    "dvd": true,
+    "makemkv": true
+  },
+  "makemkv": {
+    "autoRipOnInsert": false,
+    "minLengthSeconds": 1200,
+    "mode": "auto"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema",
+  "description": "DVD Runner user settings - Copy this to settings.json and customize paths",
+  "paths": {
+    "baseRipFolder": "C:\\videos",
+    "lastMakemkvDestination": "C:\\videos"
+  },
+  "tools": {
+    "makemkvcon": "C:\\Program Files (x86)\\MakeMKV\\makemkvcon64.exe"
+  },
+  "retention": {
+    "keepRuns": 200
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./renderer/src/*"],
+      "@shared/*": ["../../packages/shared/src/*"]
+    }
+  },
+  "references": [
+    { "path": "../../packages/shared" }
+  ]
+}

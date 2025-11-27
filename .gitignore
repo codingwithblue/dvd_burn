@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+out/
+apps/desktop/build/
+apps/desktop/dist/
+apps/desktop/out/
+*.tsbuildinfo
+
+# C# build outputs
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.userprefs
+
+# Electron
+apps/desktop/resources/runner/**
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# User-specific settings
+configs/settings.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+coverage/
+.nyc_output/
+TestResults/
+
+# Package artifacts
+*.nupkg
+*.appx
+*.msix
+*.exe
+*.dmg
+*.zip
+*.tar.gz
+
+# Temp
+tmp/
+temp/
+.cache/
